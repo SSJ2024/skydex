@@ -1,4 +1,8 @@
 ---
+parent: tyc-5808-328-1-gaia-dr4-865nm-transient
+id: siraji-independent-verification
+kind: follow-up
+author: Siam Siraji (@SSJ2024)
 title: "Independent verification: Venus stray light and RVS spike background explain both 865.68 nm spikes"
 authors:
   - name: Siam Siraji
